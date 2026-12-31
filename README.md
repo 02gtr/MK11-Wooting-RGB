@@ -2,7 +2,7 @@
 
 A single-file, zero-dependency drop-in replacement for Mortal Kombat 11's `CUESDK.x64_2015.dll` that brings MK11's native dynamic RGB lighting (menus, active menu key highlights, character color palettes, Fatalities, and Brutality effects) to **Wooting keyboards** on **Windows**.
 
-> **Platform:** Windows (x64) only. *(Linux / Steam Deck / Proton is not currently supported — feel free to open an issue if there's demand for it.)*
+> **Platform:** Windows (x64) only. *(Linux / Steam Deck / Proton is not currently supported — feel free to open an issue if there's demand for it.)* > **Downloads:** [GitHub Releases](https://github.com/02gtr/MK11-Wooting-RGB/releases) · [Nexus Mods](https://www.nexusmods.com/mortalkombat11/mods/170)
 
 ---
 
@@ -33,7 +33,7 @@ A single-file, zero-dependency drop-in replacement for Mortal Kombat 11's `CUESD
 
 ## Installation (Windows)
 
-1. Download `CUESDK.x64_2015.dll` from the **Releases** page.
+1. Download `CUESDK.x64_2015.dll` from [GitHub Releases](https://github.com/02gtr/MK11-Wooting-RGB/releases) or [Nexus Mods](https://www.nexusmods.com/mortalkombat11/mods/170).
 2. Open your Mortal Kombat 11 install directory:
    ```text
    ...\steamapps\common\Mortal Kombat 11\Binaries\Retail\
