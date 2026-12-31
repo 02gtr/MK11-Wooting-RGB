@@ -1,0 +1,23 @@
+EXPORTS
+    CorsairGetBoolPropertyValue              @1
+    CorsairGetDeviceCount                    @2
+    CorsairGetDeviceInfo                     @3
+    CorsairGetInt32PropertyValue             @4
+    CorsairGetLastError                      @5
+    CorsairGetLedIdForKeyName                @6
+    CorsairGetLedPositions                   @7
+    CorsairGetLedPositionsByDeviceIndex      @8
+    CorsairGetLedsColors                     @9
+    CorsairGetLedsColorsByDeviceIndex        @10
+    CorsairPerformProtocolHandshake          @11
+    CorsairRegisterKeypressCallback          @12
+    CorsairReleaseControl                    @13
+    CorsairRequestControl                    @14
+    CorsairSetLayerPriority                  @15
+    CorsairSetLedsColors                     @16
+    CorsairSetLedsColorsAsync                @17
+    CorsairSetLedsColorsBufferByDeviceIndex  @18
+    CorsairSetLedsColorsFlushBuffer          @19
+    CorsairSetLedsColorsFlushBufferAsync     @20
+    CorsairSubscribeForEvents                @21
+    CorsairUnsubscribeFromEvents             @22

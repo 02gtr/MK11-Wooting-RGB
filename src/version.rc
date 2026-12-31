@@ -1,0 +1,29 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 3,0,217,0
+ PRODUCTVERSION 3,0,217,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Wooting MK11 RGB Bridge"
+            VALUE "FileDescription", "Wooting RGB Bridge for Mortal Kombat 11 (CUESDK Proxy)"
+            VALUE "FileVersion", "3.0.217.0"
+            VALUE "InternalName", "CUESDK.x64_2015"
+            VALUE "OriginalFilename", "CUESDK.x64_2015.dll"
+            VALUE "ProductName", "Wooting MK11 RGB Bridge"
+            VALUE "ProductVersion", "3.0.217.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
